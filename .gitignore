@@ -1,0 +1,5 @@
+.godot/
+export/
+assets_src/
+Godot_v*
+*.x86_64

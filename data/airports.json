@@ -1,0 +1,197 @@
+{
+  "_note": "Airport list used by the game and by tools/fetch_data.py. Coordinates are the official aerodrome reference points. tz is the UTC offset in hours (winter time). radius_m is how much of the surrounding country is fetched.",
+  "airports": [
+    {
+      "icao": "KJFK",
+      "iata": "JFK",
+      "name": "John F. Kennedy International",
+      "city": "New York",
+      "country": "United States",
+      "lat": 40.6398,
+      "lon": -73.7789,
+      "tz": -5,
+      "radius_m": 8000,
+      "currency": "US Dollar (USD)",
+      "language": "English",
+      "blurb": "JFK sits on Jamaica Bay in Queens, at the south-east edge of New York City. Head north-west for the Queens grid or south to the salt marshes of the bay.",
+      "food": [
+        "a New York bagel with cream cheese",
+        "a hot pastrami sandwich",
+        "a slice of New York pizza"
+      ]
+    },
+    {
+      "icao": "EGLL",
+      "iata": "LHR",
+      "name": "London Heathrow",
+      "city": "London",
+      "country": "United Kingdom",
+      "lat": 51.4706,
+      "lon": -0.4619,
+      "tz": 0,
+      "radius_m": 8000,
+      "currency": "Pound Sterling (GBP)",
+      "language": "English",
+      "blurb": "Heathrow lies in the London Borough of Hillingdon, west of central London. To the south and west are the reservoirs of the Colne Valley and the M25 motorway.",
+      "food": [
+        "fish and chips",
+        "a full English breakfast",
+        "a cup of tea and a scone"
+      ]
+    },
+    {
+      "icao": "LFPG",
+      "iata": "CDG",
+      "name": "Paris Charles de Gaulle",
+      "city": "Paris",
+      "country": "France",
+      "lat": 49.0097,
+      "lon": 2.5479,
+      "tz": 1,
+      "radius_m": 8000,
+      "currency": "Euro (EUR)",
+      "language": "French",
+      "blurb": "Roissy-Charles de Gaulle is 23 km north-east of Paris, surrounded by the farmland and small towns of the Pays de France plain.",
+      "food": [
+        "a croissant and caf\u00e9 cr\u00e8me",
+        "a croque-monsieur",
+        "a jambon-beurre baguette"
+      ]
+    },
+    {
+      "icao": "OMDB",
+      "iata": "DXB",
+      "name": "Dubai International",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "lat": 25.2528,
+      "lon": 55.3644,
+      "tz": 4,
+      "radius_m": 8000,
+      "currency": "UAE Dirham (AED)",
+      "language": "Arabic",
+      "blurb": "Dubai International is right in the city, next to Deira and Al Garhoud. The Dubai Creek runs west of the airfield towards the Gulf.",
+      "food": [
+        "chicken shawarma",
+        "machboos (spiced rice with lamb)",
+        "Arabic coffee and dates"
+      ]
+    },
+    {
+      "icao": "WSSS",
+      "iata": "SIN",
+      "name": "Singapore Changi",
+      "city": "Singapore",
+      "country": "Singapore",
+      "lat": 1.3502,
+      "lon": 103.994,
+      "tz": 8,
+      "radius_m": 8000,
+      "currency": "Singapore Dollar (SGD)",
+      "language": "English, Malay, Mandarin, Tamil",
+      "blurb": "Changi occupies the eastern tip of Singapore island, on land reclaimed from the sea. The housing estates of Tampines and Pasir Ris lie to the west.",
+      "food": [
+        "Hainanese chicken rice",
+        "laksa",
+        "kaya toast with soft-boiled eggs"
+      ]
+    },
+    {
+      "icao": "RJTT",
+      "iata": "HND",
+      "name": "Tokyo Haneda",
+      "city": "Tokyo",
+      "country": "Japan",
+      "lat": 35.5523,
+      "lon": 139.7798,
+      "tz": 9,
+      "radius_m": 8000,
+      "currency": "Japanese Yen (JPY)",
+      "language": "Japanese",
+      "blurb": "Haneda is built out into Tokyo Bay at the mouth of the Tama River, with Ota ward to the west and Kawasaki across the river to the south.",
+      "food": [
+        "a bowl of ramen",
+        "an ekiben lunch box",
+        "onigiri and green tea"
+      ]
+    },
+    {
+      "icao": "YSSY",
+      "iata": "SYD",
+      "name": "Sydney Kingsford Smith",
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.9461,
+      "lon": 151.1772,
+      "tz": 11,
+      "radius_m": 8000,
+      "currency": "Australian Dollar (AUD)",
+      "language": "English",
+      "blurb": "Sydney Airport sits on the north shore of Botany Bay, eight kilometres south of the city centre. Its parallel runway reaches out into the bay.",
+      "food": [
+        "a meat pie",
+        "a flat white and banana bread",
+        "a barramundi burger"
+      ]
+    },
+    {
+      "icao": "KLAX",
+      "iata": "LAX",
+      "name": "Los Angeles International",
+      "city": "Los Angeles",
+      "country": "United States",
+      "lat": 33.9425,
+      "lon": -118.4081,
+      "tz": -8,
+      "radius_m": 8000,
+      "currency": "US Dollar (USD)",
+      "language": "English",
+      "blurb": "LAX is on the Pacific coast at Westchester, with the beaches of Playa del Rey and El Segundo just west of the runways.",
+      "food": [
+        "fish tacos",
+        "a cheeseburger",
+        "an a\u00e7a\u00ed bowl"
+      ]
+    },
+    {
+      "icao": "NGTA",
+      "iata": "TRW",
+      "name": "Bonriki International",
+      "city": "Tarawa",
+      "country": "Kiribati",
+      "lat": 1.3816,
+      "lon": 173.1471,
+      "tz": 12,
+      "radius_m": 8000,
+      "size": "small",
+      "currency": "Australian Dollar (AUD)",
+      "language": "Gilbertese (Te taetae ni Kiribati), English",
+      "blurb": "Bonriki sits on the narrow coral atoll of South Tarawa, the capital of Kiribati. A single causeway road runs west past Bairiki and Betio, with the lagoon on one side and the Pacific on the other.",
+      "food": [
+        "fried reef fish with rice",
+        "te bua toro (breadfruit)",
+        "coconut toddy (karewe)"
+      ]
+    },
+    {
+      "icao": "ANYN",
+      "iata": "INU",
+      "name": "Nauru International",
+      "city": "Yaren",
+      "country": "Nauru",
+      "lat": -0.5472,
+      "lon": 166.9191,
+      "tz": 12,
+      "radius_m": 6000,
+      "size": "small",
+      "currency": "Australian Dollar (AUD)",
+      "language": "Nauruan, English",
+      "blurb": "Nauru's airport takes up much of the coastal strip in Yaren district. The ring road around the whole island is only about 19 km long, and the phosphate plateau of Topside rises inland.",
+      "food": [
+        "coconut fish with rice",
+        "fried chicken and rice",
+        "fresh coconut"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "fir_sapling": [
+  {
+   "file": "fir_sapling_s0.png",
+   "aspect": 0.6659663865546218
+  },
+  {
+   "file": "fir_sapling_s1.png",
+   "aspect": 0.6829971181556196
+  },
+  {
+   "file": "fir_sapling_s2.png",
+   "aspect": 0.8513011152416357
+  }
+ ],
+ "island_tree_02": [
+  {
+   "file": "island_tree_02_s0.png",
+   "aspect": 1.2349323493234932
+  }
+ ],
+ "jacaranda_tree": [
+  {
+   "file": "jacaranda_tree_s0.png",
+   "aspect": 1.2534332084893882
+  }
+ ],
+ "pine_sapling_small": [
+  {
+   "file": "pine_sapling_small_s0.png",
+   "aspect": 0.6105476673427992
+  },
+  {
+   "file": "pine_sapling_small_s1.png",
+   "aspect": 0.5163727959697733
+  },
+  {
+   "file": "pine_sapling_small_s2.png",
+   "aspect": 0.536986301369863
+  }
+ ],
+ "quiver_tree_01": [
+  {
+   "file": "quiver_tree_01_s0.png",
+   "aspect": 0.4362549800796813
+  }
+ ],
+ "searsia_lucida": [
+  {
+   "file": "searsia_lucida_s0.png",
+   "aspect": 2.044806517311609
+  }
+ ]
+}
